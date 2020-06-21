@@ -11,7 +11,7 @@ For example, one of the most common is ```<``` character because of [positive lo
 |--|--|--|--|
 |```(?<=Version=)\d.\d.\d```|```(?^^^<=Version=)\d.\d.\d```|
 
-But this is not always reliable since ometimes you need different escaping in different circumstances (interactive or batch file). So, there are two more solutions introduced by ```grepl```
+But this is not always reliable since sometimes you need different escaping in different circumstances (interactive or batch file). So, there are two more solutions introduced by ```grepl```
 
 ## Solution - external files & variables
 
