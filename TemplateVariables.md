@@ -22,6 +22,7 @@ One of obvious solution is to keep RegEx in a separate file that will be read di
 But this intruduces another problem - a content of the file is hardcoded, so you got additional limitation for you automation scripts. To overcome this, you can use template variables in you RegEx patterns. The syntax for this variables is taken to have as less as possible interference with RegEx rules and shell special characters
 
 ```(?'varname')``` - introduces a variable in RegEx pattern
+
 In .Net RegEx one of possible syntak for named groups is ```(?'name'pattern)```, so I decided to make use of this syntax with empty pattern to specify template variables
 
 During the call you can pass an actual value for your automation script
