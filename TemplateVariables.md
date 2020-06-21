@@ -30,3 +30,17 @@ During the call you can pass an actual value for your automation script
 ``` grepl -f my.rx *.csproj -r --var lib System.Web ```
 
 ## Solution - predefined variables
+
+Based on the same variable approach you can make use of predefined variables instead of shell escaping.
+
+|Variable|Effect|
+|--|--|
+|q|```"```|
+|lt|```<```|
+|gt|```>```|
+|or|```\|```|
+
+
+e.g. ``` grepl (?<=Version=) *.csproj -r``` can be escaped as  ``` grepl (?(?'lt')=Version=) *.csproj -r``` 
+
+
