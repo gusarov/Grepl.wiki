@@ -8,7 +8,7 @@ grepl \<RegEx\> \<FileMask\>
 
 |Target|Example|
 |--|--|
-|Single file|```grepl <RegEx> test.txt```|
+|Single file|<pre>grepl <RegEx> <b>test.txt</b></pre>|
 |Two files|```grepl <RegEx> test.txt test2.txt```|
 |Multiple files in single directory|```grepl <RegEx> *.txt```
 |Multiple files recursively|```grepl <RegEx> *.txt -r```|
