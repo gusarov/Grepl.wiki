@@ -33,3 +33,17 @@ Grepl RegEx uses .Net Core and you can find detailed [patterns documentation her
 |Two files|```grepl <RegEx> test.txt test2.txt```|
 |Multiple files in single directory|```grepl <RegEx> *.txt```
 |Multiple files recursively|```grepl <RegEx> *.txt -r```|
+
+## Replace specifiers
+
+*__NOTE__: By default grepl does not saves changes! You can play around as long as you need and when you are ready, add --save to persist the cahnges*
+
+|Option|Effect|
+|--|--|
+|-$ &lt;Replacement>|Specify a replacement for matched text|
+|--save |Actually save changes. By default it works in preview mode (dry run)|
+
+
+|Target|Example|
+|--|--|
+|Cat to Dog|``` grepl cat -$ dog *.html -r```|
