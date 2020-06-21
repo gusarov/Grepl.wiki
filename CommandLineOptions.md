@@ -4,7 +4,7 @@ grepl \<RegEx\> \<FileMask\>
 
 ```grepl Version=\d.\d.\d *.js```
 
-## File selector
+## File selectors
 
 |Target|Example|
 |--|--|
