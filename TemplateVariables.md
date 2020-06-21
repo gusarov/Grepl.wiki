@@ -23,7 +23,7 @@ But this intruduces another problem - a content of the file is hardcoded, so you
 
 ```(?'varname')``` - introduces a variable in RegEx pattern
 
-In .Net RegEx one of possible syntak for named groups is ```(?'name'pattern)```, so I decided to make use of this syntax with empty pattern to specify template variables
+In .Net RegEx one of possible syntax for named groups is ```(?'name'pattern)```, so I decided to make use of this syntax with empty pattern to specify template variables
 
 During the call you can pass an actual value for your automation script
 
