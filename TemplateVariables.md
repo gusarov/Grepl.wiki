@@ -36,9 +36,11 @@ Based on the same variable approach you can make use of predefined variables ins
 |Variable|Effect|
 |--|--|
 |q|```"```|
+|caret|```^```|
 |lt|```<```|
 |gt|```>```|
 |or|```\|```|
+|o/o|```%```|
 
 
 e.g. ``` grepl (?<=Version=) *.csproj -r``` can be escaped as  ``` grepl (?(?'lt')=Version=) *.csproj -r``` 
