@@ -10,7 +10,7 @@ Because this tool is intended for bulk files processing, this options are enable
 
 |Area|Engine Option|Default|Enable|Disable|Example|
 |--|--|--|--|--|--|
-|^ and $ character match beginning of file or a line|Multiline|Enabled (per line)|(?m)| (?-m)| (?-m)^test$ will match only when entire file contains "test" |
+|^ and $ character match beginning of file or a line|Multiline|Enabled (per line)|(?m)| (?-m)| (?-m)^test$ will match only when entire file content is "test" |
 |. matches \r \n |Singleline|Disabled|(?s)| (?-s)| (?s)the.body will match even if file contains "xx the xx\r\n xx body" |
 |ignore case|IgnoreCase|Disabled|(?i)|(?-i)| |
 
